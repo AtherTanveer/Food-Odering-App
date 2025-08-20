@@ -1,0 +1,138 @@
+.foofouter{
+    background-image: linear-gradient(#000000b2,#0000009f),url(./assets/backg_Pizza.jpg) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+}
+
+.pizza_2img{
+    background-image: url(./assets/pizza2-removebg-preview.png) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+   
+}
+
+.pizza_title{
+    padding-top: 25vh;
+    color: white;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+  
+    
+}
+
+.pizza_title h1{
+    font-size: 7vw;
+    font-weight: 700;
+}
+.pizza_title p{
+    font-size: 2vw;
+    font-weight: 200;
+   text-align: center;
+   /* font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif */
+}
+
+.pizza_title button{
+   background-color: rgba(255, 0, 0, 0.685);
+   color: white;
+   font-size: 1vw;
+}
+
+.pizza_title button:hover{
+    background-color: rgba(255, 166, 0, 0.26);
+    color: white;
+   
+   
+ }
+
+ @media(max-width:700px){
+    .pizza_title button{
+        font-size: 3vw;
+      
+     }
+ }
+
+
+.logo{
+    font-weight: bold;
+}
+.logo span{
+    color: #e61313;
+}
+.header h1{
+    font-size: 5vw;
+}
+.header span{
+    color: #e61313;
+}
+h6,h2{
+    text-transform: uppercase;
+    text-align: center;
+    margin: 15px 0px;
+}
+h2 span{
+    color: #e61313;
+}
+.menu{
+    text-align: center;
+}
+.row-menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.col-menu{
+    flex-basis: 10% ;
+}
+
+@media(max-width:992px){
+    .row-menu{flex-direction: column;}
+}
+
+.foodNDP #name{
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.onshow{
+    display: grid;
+}
+
+.notshow{
+    display:none;
+}
+
+.active{
+    scale: 1.1;
+    border: 2px solid red;
+}
+
+.Active:hover{
+    scale: 1.01;
+   
+}
+
+.shoppingCard:hover{
+   box-shadow: 1px 7px 20px rgba(71, 69, 69, 0.336);
+}
+
+.FooterDiv{
+    height: 300px;
+    background-color: rgba(61, 15, 7, 0.836);
+    justify-content: center;
+    color: rgb(255, 255, 255);
+    justify-items: center;
+    align-items: center;
+}
+
+.gellary{
+    background-color: lightgray;
+}
+
+.chef{
+    background-color: lightgray;
+}
